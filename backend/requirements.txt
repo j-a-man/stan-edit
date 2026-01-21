@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+google-generativeai
+faster-whisper
+ffmpeg-python
+scenedetect
+opencv-python
+python-dotenv
+pydantic-settings
